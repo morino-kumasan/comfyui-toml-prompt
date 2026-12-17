@@ -126,9 +126,19 @@ def check_when(target: PromptDict, context: Context):
             or any([(key in context.loaded_keys) for key in target["_when_any"]])
         )
         and (
+            "_when_all" not in target
+            or all([(key in context.loaded_keys) for key in target["_when_all"]])
+        )
+        and (
             "_when_not_any" not in target
             or any(
                 [(key not in context.loaded_keys) for key in target["_when_not_any"]]
+            )
+        )
+        and (
+            "_when_not_all" not in target
+            or all(
+                [(key not in context.loaded_keys) for key in target["_when_not_all"]]
             )
         )
     )

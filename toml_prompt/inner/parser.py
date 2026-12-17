@@ -501,6 +501,8 @@ class PromptTagParser(HTMLParser):
         assert "key_not" not in attrs or isinstance(attrs["key_not"], str)
         assert "key_any" not in attrs or isinstance(attrs["key_any"], list)
         assert "key_not_any" not in attrs or isinstance(attrs["key_not_any"], list)
+        assert "key_all" not in attrs or isinstance(attrs["key_all"], list)
+        assert "key_not_all" not in attrs or isinstance(attrs["key_not_all"], list)
         assert "key_empty" not in attrs or isinstance(attrs["key_empty"], str)
         assert "key_not_empty" not in attrs or isinstance(attrs["key_not_empty"], str)
         return (
@@ -518,6 +520,21 @@ class PromptTagParser(HTMLParser):
                     [
                         (key not in self.context.loaded_keys)
                         for key in attrs["key_not_any"]
+                    ]
+                )
+            )
+            or (
+                "key_all" in attrs
+                and isinstance(attrs["key_all"], list)
+                and all([(key in self.context.loaded_keys) for key in attrs["key_all"]])
+            )
+            or (
+                "key_not_all" in attrs
+                and isinstance(attrs["key_not_all"], list)
+                and all(
+                    [
+                        (key not in self.context.loaded_keys)
+                        for key in attrs["key_not_all"]
                     ]
                 )
             )
