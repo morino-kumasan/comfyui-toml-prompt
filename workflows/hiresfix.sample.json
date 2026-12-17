@@ -1,8 +1,8 @@
 {
   "id": "c02333ed-b4f4-4a46-b23e-9c8258468608",
   "revision": 0,
-  "last_node_id": 253,
-  "last_link_id": 749,
+  "last_node_id": 254,
+  "last_link_id": 752,
   "nodes": [
     {
       "id": 130,
@@ -142,7 +142,13 @@
                                                                 [
                                                                   [
                                                                     [
-                                                                      ""
+                                                                      [
+                                                                        [
+                                                                          [
+                                                                            ""
+                                                                          ]
+                                                                        ]
+                                                                      ]
                                                                     ]
                                                                   ]
                                                                 ]
@@ -207,7 +213,13 @@
                                                                 [
                                                                   [
                                                                     [
-                                                                      ""
+                                                                      [
+                                                                        [
+                                                                          [
+                                                                            ""
+                                                                          ]
+                                                                        ]
+                                                                      ]
                                                                     ]
                                                                   ]
                                                                 ]
@@ -369,14 +381,14 @@
       "widgets_values": [
         1.5,
         0.6,
-        20,
-        5
+        12,
+        3
       ],
       "widgets_values_named": {
         "value": 1.5,
         "value_1": 0.6,
-        "value_2": 20,
-        "value_3": 5
+        "value_2": 12,
+        "value_3": 3
       }
     },
     {
@@ -725,7 +737,7 @@
       ],
       "size": [
         210,
-        248
+        268
       ],
       "flags": {
         "collapsed": false
@@ -814,6 +826,14 @@
           "links": [
             739
           ]
+        },
+        {
+          "label": "clip_type",
+          "name": "STRING_5",
+          "type": "STRING",
+          "links": [
+            752
+          ]
         }
       ],
       "properties": {
@@ -846,7 +866,7 @@
       ],
       "size": [
         295.05234375,
-        170
+        194
       ],
       "flags": {},
       "order": 12,
@@ -867,6 +887,14 @@
             "name": "clip_name"
           },
           "link": 686
+        },
+        {
+          "name": "clip_type",
+          "type": "STRING",
+          "widget": {
+            "name": "clip_type"
+          },
+          "link": 752
         },
         {
           "name": "vae_name",
@@ -916,12 +944,14 @@
         "",
         "",
         "",
+        0,
         0
       ],
       "widgets_values_named": {
         "ckpt_name": "",
         "clip_name": "",
-        "vae_name": "",
+        "clip_type": "",
+        "vae_name": 0,
         "stop_at_clip_layer": 0
       }
     },
@@ -1308,22 +1338,6 @@
       "STRING"
     ],
     [
-      687,
-      240,
-      2,
-      241,
-      2,
-      "STRING"
-    ],
-    [
-      688,
-      240,
-      5,
-      241,
-      3,
-      "INT"
-    ],
-    [
       700,
       229,
       0,
@@ -1492,6 +1506,22 @@
       "IMAGE"
     ],
     [
+      687,
+      240,
+      2,
+      241,
+      3,
+      "STRING"
+    ],
+    [
+      688,
+      240,
+      5,
+      241,
+      4,
+      "INT"
+    ],
+    [
       706,
       240,
       3,
@@ -1506,6 +1536,14 @@
       243,
       2,
       "INT"
+    ],
+    [
+      752,
+      240,
+      9,
+      241,
+      2,
+      "STRING"
     ]
   ],
   "groups": [
@@ -1559,8 +1597,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 253,
-          "lastLinkId": 749,
+          "lastNodeId": 254,
+          "lastLinkId": 752,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1581,7 +1619,7 @@
             1612.5734591442133,
             745.0850924746358,
             128,
-            228
+            248
           ]
         },
         "inputs": [
@@ -1607,7 +1645,8 @@
               588,
               589,
               590,
-              591
+              591,
+              750
             ],
             "localized_name": "json_text",
             "pos": [
@@ -1738,6 +1777,19 @@
             "pos": [
               1636.5734591442133,
               929.0850924746358
+            ]
+          },
+          {
+            "id": "6b3dfd5e-0b9b-43da-8a26-4c37bcc19b38",
+            "name": "STRING_5",
+            "type": "STRING",
+            "linkIds": [
+              751
+            ],
+            "label": "clip_type",
+            "pos": [
+              1636.5734591442133,
+              949.0850924746358
             ]
           }
         ],
@@ -2379,6 +2431,55 @@
               "text": "",
               "default_value": true
             }
+          },
+          {
+            "id": 254,
+            "type": "JsonExtractString",
+            "pos": [
+              1218.8843549010485,
+              1132.7733113214317
+            ],
+            "size": [
+              210,
+              112
+            ],
+            "flags": {
+              "collapsed": true
+            },
+            "order": 13,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "json_string",
+                "name": "json_string",
+                "type": "STRING",
+                "widget": {
+                  "name": "json_string"
+                },
+                "link": 750
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "文字列",
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  751
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "JsonExtractString"
+            },
+            "widgets_values": [
+              "",
+              "clip_type"
+            ],
+            "widgets_values_named": {
+              "json_string": "",
+              "key": "clip_type"
+            }
           }
         ],
         "groups": [],
@@ -2558,6 +2659,22 @@
             "target_id": -20,
             "target_slot": 0,
             "type": "STRING"
+          },
+          {
+            "id": 750,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 254,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 751,
+            "origin_id": 254,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 9,
+            "type": "STRING"
           }
         ],
         "extra": {}
@@ -2567,8 +2684,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 253,
-          "lastLinkId": 749,
+          "lastNodeId": 254,
+          "lastLinkId": 752,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2967,8 +3084,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 253,
-          "lastLinkId": 749,
+          "lastNodeId": 254,
+          "lastLinkId": 752,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3473,8 +3590,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 253,
-          "lastLinkId": 749,
+          "lastNodeId": 254,
+          "lastLinkId": 752,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3672,8 +3789,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 253,
-          "lastLinkId": 749,
+          "lastNodeId": 254,
+          "lastLinkId": 752,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3980,20 +4097,20 @@
             "type": "FLOAT"
           },
           {
-            "id": 726,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 250,
-            "target_slot": 0,
-            "type": "FLOAT"
-          },
-          {
             "id": 749,
             "origin_id": -10,
             "origin_slot": 3,
             "target_id": 249,
             "target_slot": 1,
             "type": "COMBO"
+          },
+          {
+            "id": 726,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 250,
+            "target_slot": 0,
+            "type": "FLOAT"
           }
         ],
         "extra": {}
@@ -4003,8 +4120,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 253,
-          "lastLinkId": 749,
+          "lastNodeId": 254,
+          "lastLinkId": 752,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4682,10 +4799,10 @@
     "frontendVersion": "1.53.6",
     "workflowRendererVersion": "LG",
     "ds": {
-      "scale": 0.8033508422585288,
+      "scale": 0.47028361809310654,
       "offset": [
-        206.86419702270837,
-        753.4558372571439
+        1014.0483505660634,
+        873.4825963887229
       ]
     }
   },

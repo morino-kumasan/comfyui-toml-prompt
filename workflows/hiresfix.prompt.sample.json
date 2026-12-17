@@ -1,8 +1,8 @@
 {
   "id": "c02333ed-b4f4-4a46-b23e-9c8258468608",
   "revision": 0,
-  "last_node_id": 274,
-  "last_link_id": 777,
+  "last_node_id": 275,
+  "last_link_id": 780,
   "nodes": [
     {
       "id": 130,
@@ -157,7 +157,9 @@
                           [
                             [
                               [
-                                ""
+                                [
+                                  ""
+                                ]
                               ]
                             ]
                           ]
@@ -184,7 +186,9 @@
                           [
                             [
                               [
-                                ""
+                                [
+                                  ""
+                                ]
                               ]
                             ]
                           ]
@@ -451,7 +455,6 @@
           ]
         }
       ],
-      "title": "AdjustImage",
       "properties": {
         "previewExposures": []
       },
@@ -572,7 +575,7 @@
       ],
       "size": [
         235.05234375,
-        170
+        194
       ],
       "flags": {},
       "order": 9,
@@ -593,6 +596,14 @@
             "name": "clip_name"
           },
           "link": 745
+        },
+        {
+          "name": "clip_type",
+          "type": "STRING",
+          "widget": {
+            "name": "clip_type"
+          },
+          "link": 780
         },
         {
           "name": "vae_name",
@@ -643,12 +654,14 @@
         "",
         "",
         "",
+        0,
         0
       ],
       "widgets_values_named": {
         "ckpt_name": "",
         "clip_name": "",
-        "vae_name": "",
+        "clip_type": "",
+        "vae_name": 0,
         "stop_at_clip_layer": 0
       }
     },
@@ -661,7 +674,7 @@
       ],
       "size": [
         210,
-        288
+        308
       ],
       "flags": {
         "collapsed": false
@@ -758,6 +771,14 @@
           "name": "INT_3",
           "type": "INT",
           "links": []
+        },
+        {
+          "label": "clip_type",
+          "name": "STRING_5",
+          "type": "STRING",
+          "links": [
+            780
+          ]
         }
       ],
       "properties": {
@@ -1121,22 +1142,6 @@
       "STRING"
     ],
     [
-      746,
-      270,
-      2,
-      253,
-      2,
-      "STRING"
-    ],
-    [
-      747,
-      270,
-      5,
-      253,
-      3,
-      "INT"
-    ],
-    [
       753,
       253,
       2,
@@ -1311,6 +1316,30 @@
       250,
       1,
       "LATENT"
+    ],
+    [
+      746,
+      270,
+      2,
+      253,
+      3,
+      "STRING"
+    ],
+    [
+      747,
+      270,
+      5,
+      253,
+      4,
+      "INT"
+    ],
+    [
+      780,
+      270,
+      11,
+      253,
+      2,
+      "STRING"
     ]
   ],
   "groups": [
@@ -1364,8 +1393,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 6,
-          "lastNodeId": 274,
-          "lastLinkId": 777,
+          "lastNodeId": 275,
+          "lastLinkId": 780,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1760,8 +1789,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 6,
-          "lastNodeId": 274,
-          "lastLinkId": 777,
+          "lastNodeId": 275,
+          "lastLinkId": 780,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2147,8 +2176,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 6,
-          "lastNodeId": 274,
-          "lastLinkId": 777,
+          "lastNodeId": 275,
+          "lastLinkId": 780,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2169,7 +2198,7 @@
             1612.5734591442133,
             745.0850924746358,
             128,
-            268
+            288
           ]
         },
         "inputs": [
@@ -2199,7 +2228,8 @@
               573,
               574,
               589,
-              590
+              590,
+              778
             ],
             "localized_name": "json_text",
             "pos": [
@@ -2357,6 +2387,19 @@
               1636.5734591442133,
               969.0850924746358
             ]
+          },
+          {
+            "id": "baafbf42-d1ea-40fd-ab91-2f030a0dce3e",
+            "name": "STRING_5",
+            "type": "STRING",
+            "linkIds": [
+              779
+            ],
+            "label": "clip_type",
+            "pos": [
+              1636.5734591442133,
+              989.0850924746358
+            ]
           }
         ],
         "widgets": [],
@@ -2375,7 +2418,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 0,
+            "order": 1,
             "mode": 0,
             "inputs": [
               {
@@ -2424,7 +2467,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 1,
+            "order": 2,
             "mode": 0,
             "inputs": [
               {
@@ -2473,7 +2516,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 2,
+            "order": 3,
             "mode": 0,
             "inputs": [
               {
@@ -2522,7 +2565,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 3,
+            "order": 4,
             "mode": 0,
             "inputs": [
               {
@@ -2571,7 +2614,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 4,
+            "order": 5,
             "mode": 0,
             "inputs": [
               {
@@ -2620,7 +2663,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 5,
+            "order": 6,
             "mode": 0,
             "inputs": [
               {
@@ -2669,7 +2712,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 6,
+            "order": 7,
             "mode": 0,
             "inputs": [
               {
@@ -2718,7 +2761,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 7,
+            "order": 8,
             "mode": 0,
             "inputs": [
               {
@@ -2767,7 +2810,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 8,
+            "order": 9,
             "mode": 0,
             "inputs": [
               {
@@ -2816,7 +2859,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 9,
+            "order": 10,
             "mode": 0,
             "inputs": [
               {
@@ -2865,7 +2908,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 10,
+            "order": 11,
             "mode": 0,
             "inputs": [
               {
@@ -2914,7 +2957,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 11,
+            "order": 12,
             "mode": 0,
             "inputs": [
               {
@@ -2963,7 +3006,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 12,
+            "order": 13,
             "mode": 0,
             "inputs": [
               {
@@ -3012,7 +3055,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 13,
+            "order": 14,
             "mode": 0,
             "inputs": [
               {
@@ -3061,7 +3104,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 14,
+            "order": 15,
             "mode": 0,
             "inputs": [
               {
@@ -3110,7 +3153,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 15,
+            "order": 16,
             "mode": 0,
             "inputs": [
               {
@@ -3159,7 +3202,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 16,
+            "order": 17,
             "mode": 0,
             "inputs": [
               {
@@ -3192,6 +3235,55 @@
             "widgets_values_named": {
               "text": "",
               "default_value": 20
+            }
+          },
+          {
+            "id": 275,
+            "type": "JsonExtractString",
+            "pos": [
+              1220.7992593460176,
+              1218.362789740296
+            ],
+            "size": [
+              210,
+              112
+            ],
+            "flags": {
+              "collapsed": true
+            },
+            "order": 15,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "json_string",
+                "name": "json_string",
+                "type": "STRING",
+                "widget": {
+                  "name": "json_string"
+                },
+                "link": 778
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "文字列",
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  779
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "JsonExtractString"
+            },
+            "widgets_values": [
+              "",
+              "clip_type"
+            ],
+            "widgets_values_named": {
+              "json_string": "",
+              "key": "clip_type"
             }
           }
         ],
@@ -3420,6 +3512,22 @@
             "target_id": -20,
             "target_slot": 3,
             "type": "INT"
+          },
+          {
+            "id": 778,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 275,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 779,
+            "origin_id": 275,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 11,
+            "type": "STRING"
           }
         ],
         "extra": {}
@@ -3429,8 +3537,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 6,
-          "lastNodeId": 274,
-          "lastLinkId": 777,
+          "lastNodeId": 275,
+          "lastLinkId": 780,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4108,8 +4216,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 6,
-          "lastNodeId": 274,
-          "lastLinkId": 777,
+          "lastNodeId": 275,
+          "lastLinkId": 780,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4498,8 +4606,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 6,
-          "lastNodeId": 274,
-          "lastLinkId": 777,
+          "lastNodeId": 275,
+          "lastLinkId": 780,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4773,10 +4881,10 @@
     "frontendVersion": "1.53.6",
     "workflowRendererVersion": "LG",
     "ds": {
-      "scale": 0.812609841827768,
+      "scale": 0.5074913390581577,
       "offset": [
-        198.66666666666674,
-        799.242227629089
+        931.8016118014211,
+        855.7141890331299
       ]
     }
   },

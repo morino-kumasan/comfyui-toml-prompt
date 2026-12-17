@@ -219,6 +219,7 @@ class CheckPointLoaderFromString:
             "required": {
                 "ckpt_name": ("STRING",),
                 "clip_name": ("STRING",),
+                "clip_type": ("STRING",),
                 "vae_name": ("STRING",),
                 "stop_at_clip_layer": (
                     "INT",
@@ -237,11 +238,16 @@ class CheckPointLoaderFromString:
         self,
         ckpt_name: str,
         clip_name: str | None = None,
+        clip_type: str | None = None,
         vae_name: str | None = None,
         stop_at_clip_layer: int | None = None,
     ):
         ckpt = self.ckpt_loader.load_checkpoint(ckpt_name)
-        clip = self.clip_loader.load_clip(clip_name)[0] if clip_name else ckpt[1]
+        clip = (
+            self.clip_loader.load_clip(clip_name, clip_type or "stable_diffusion")[0]
+            if clip_name
+            else ckpt[1]
+        )
         vae = self.vae_loader.load_vae(vae_name)[0] if vae_name else ckpt[2]
         if stop_at_clip_layer is not None and stop_at_clip_layer < 0:
             clip = self.clip_set.set_last_layer(clip, stop_at_clip_layer)[0]

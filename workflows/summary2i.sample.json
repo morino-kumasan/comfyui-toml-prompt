@@ -1,8 +1,8 @@
 {
   "id": "c02333ed-b4f4-4a46-b23e-9c8258468608",
   "revision": 0,
-  "last_node_id": 214,
-  "last_link_id": 640,
+  "last_node_id": 215,
+  "last_link_id": 643,
   "nodes": [
     {
       "id": 130,
@@ -120,7 +120,7 @@
       ],
       "size": [
         210,
-        288
+        308
       ],
       "flags": {
         "collapsed": false
@@ -224,6 +224,14 @@
           "type": "INT",
           "links": [
             634
+          ]
+        },
+        {
+          "label": "clip_type",
+          "name": "STRING_5",
+          "type": "STRING",
+          "links": [
+            643
           ]
         }
       ],
@@ -332,7 +340,7 @@
       ],
       "size": [
         295.05234375,
-        170
+        194
       ],
       "flags": {
         "collapsed": false
@@ -355,6 +363,14 @@
             "name": "clip_name"
           },
           "link": 604
+        },
+        {
+          "name": "clip_type",
+          "type": "STRING",
+          "widget": {
+            "name": "clip_type"
+          },
+          "link": 643
         },
         {
           "name": "vae_name",
@@ -403,13 +419,15 @@
         "",
         "",
         "",
-        -1
+        -1,
+        0
       ],
       "widgets_values_named": {
         "ckpt_name": "",
         "clip_name": "",
-        "vae_name": "",
-        "stop_at_clip_layer": -1
+        "clip_type": "",
+        "vae_name": -1,
+        "stop_at_clip_layer": 0
       }
     },
     {
@@ -598,22 +616,6 @@
       "STRING"
     ],
     [
-      605,
-      207,
-      2,
-      210,
-      2,
-      "STRING"
-    ],
-    [
-      606,
-      207,
-      5,
-      210,
-      3,
-      "INT"
-    ],
-    [
       619,
       204,
       0,
@@ -740,6 +742,30 @@
       130,
       0,
       "IMAGE"
+    ],
+    [
+      605,
+      207,
+      2,
+      210,
+      3,
+      "STRING"
+    ],
+    [
+      606,
+      207,
+      5,
+      210,
+      4,
+      "INT"
+    ],
+    [
+      643,
+      207,
+      11,
+      210,
+      2,
+      "STRING"
     ]
   ],
   "groups": [
@@ -793,8 +819,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 214,
-          "lastLinkId": 640,
+          "lastNodeId": 215,
+          "lastLinkId": 643,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -815,7 +841,7 @@
             1612.5734591442133,
             745.0850924746358,
             128,
-            268
+            288
           ]
         },
         "inputs": [
@@ -845,7 +871,8 @@
               578,
               579,
               580,
-              581
+              581,
+              641
             ],
             "localized_name": "json_text",
             "pos": [
@@ -1003,6 +1030,19 @@
               1636.5734591442133,
               969.0850924746358
             ]
+          },
+          {
+            "id": "5ec8cdc6-33b2-488f-8e53-00a831ff68bd",
+            "name": "STRING_5",
+            "type": "STRING",
+            "linkIds": [
+              642
+            ],
+            "label": "clip_type",
+            "pos": [
+              1636.5734591442133,
+              989.0850924746358
+            ]
           }
         ],
         "widgets": [],
@@ -1021,7 +1061,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 0,
+            "order": 1,
             "mode": 0,
             "inputs": [
               {
@@ -1070,7 +1110,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 1,
+            "order": 2,
             "mode": 0,
             "inputs": [
               {
@@ -1119,7 +1159,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 2,
+            "order": 3,
             "mode": 0,
             "inputs": [
               {
@@ -1168,7 +1208,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 3,
+            "order": 4,
             "mode": 0,
             "inputs": [
               {
@@ -1217,7 +1257,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 4,
+            "order": 5,
             "mode": 0,
             "inputs": [
               {
@@ -1266,7 +1306,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 5,
+            "order": 6,
             "mode": 0,
             "inputs": [
               {
@@ -1315,7 +1355,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 6,
+            "order": 7,
             "mode": 0,
             "inputs": [
               {
@@ -1364,7 +1404,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 7,
+            "order": 8,
             "mode": 0,
             "inputs": [
               {
@@ -1413,7 +1453,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 8,
+            "order": 9,
             "mode": 0,
             "inputs": [
               {
@@ -1462,7 +1502,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 9,
+            "order": 10,
             "mode": 0,
             "inputs": [
               {
@@ -1511,7 +1551,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 10,
+            "order": 11,
             "mode": 0,
             "inputs": [
               {
@@ -1560,7 +1600,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 11,
+            "order": 12,
             "mode": 0,
             "inputs": [
               {
@@ -1609,7 +1649,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 12,
+            "order": 13,
             "mode": 0,
             "inputs": [
               {
@@ -1658,7 +1698,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 13,
+            "order": 14,
             "mode": 0,
             "inputs": [
               {
@@ -1707,7 +1747,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 14,
+            "order": 15,
             "mode": 0,
             "inputs": [
               {
@@ -1756,7 +1796,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 15,
+            "order": 16,
             "mode": 0,
             "inputs": [
               {
@@ -1805,7 +1845,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 16,
+            "order": 17,
             "mode": 0,
             "inputs": [
               {
@@ -1838,6 +1878,55 @@
             "widgets_values_named": {
               "text": "",
               "default_value": 20
+            }
+          },
+          {
+            "id": 215,
+            "type": "JsonExtractString",
+            "pos": [
+              1224.3366982048606,
+              1213.3365606493974
+            ],
+            "size": [
+              210,
+              112
+            ],
+            "flags": {
+              "collapsed": true
+            },
+            "order": 15,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "json_string",
+                "name": "json_string",
+                "type": "STRING",
+                "widget": {
+                  "name": "json_string"
+                },
+                "link": 641
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "文字列",
+                "name": "STRING",
+                "type": "STRING",
+                "links": [
+                  642
+                ]
+              }
+            ],
+            "properties": {
+              "Node name for S&R": "JsonExtractString"
+            },
+            "widgets_values": [
+              "",
+              "clip_type"
+            ],
+            "widgets_values_named": {
+              "json_string": "",
+              "key": "clip_type"
             }
           }
         ],
@@ -2066,6 +2155,22 @@
             "target_id": -20,
             "target_slot": 0,
             "type": "STRING"
+          },
+          {
+            "id": 641,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 215,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 642,
+            "origin_id": 215,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 11,
+            "type": "STRING"
           }
         ],
         "extra": {}
@@ -2075,8 +2180,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 214,
-          "lastLinkId": 640,
+          "lastNodeId": 215,
+          "lastLinkId": 643,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2814,10 +2919,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.812609841827768,
+      "scale": 0.5072922052650168,
       "offset": [
-        198.66666666666674,
-        799.242227629089
+        945.2951332716558,
+        855.7982376106105
       ]
     },
     "frontendVersion": "1.53.6",
